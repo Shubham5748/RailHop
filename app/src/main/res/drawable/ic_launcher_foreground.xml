@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Parcel box -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M30,38 L54,26 L78,38 L78,72 L54,84 L30,72 Z"/>
+    <path android:fillColor="#F59E0B"
+        android:pathData="M30,38 L54,50 L78,38 L54,26 Z"/>
+    <path android:fillColor="#0F766E"
+        android:pathData="M50,32 L58,32 L58,78 L50,74 Z"/>
+    <!-- Rail track -->
+    <path android:fillColor="#134E4A"
+        android:pathData="M22,90 L86,90 L86,94 L22,94 Z"/>
+    <path android:fillColor="#134E4A"
+        android:pathData="M28,86 L32,86 L32,90 L28,90 Z M40,86 L44,86 L44,90 L40,90 Z M52,86 L56,86 L56,90 L52,90 Z M64,86 L68,86 L68,90 L64,90 Z M76,86 L80,86 L80,90 L76,90 Z"/>
+</vector>
